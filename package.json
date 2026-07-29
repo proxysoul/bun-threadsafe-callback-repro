@@ -1,0 +1,7 @@
+{
+  "name": "bun-ffi-repro",
+  "private": true,
+  "dependencies": {
+    "@ff-labs/fff-bun": "0.10.1"
+  }
+}
